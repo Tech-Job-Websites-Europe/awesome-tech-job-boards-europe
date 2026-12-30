@@ -236,6 +236,7 @@ Boards focused on remote-first or fully remote tech roles, popular with European
 - [Arc.dev](https://arc.dev) - Remote jobs platform for developers.
 - [Otta](https://otta.com) - Startup and scaleup jobs, remote-friendly.
 - [Himalayas](https://himalayas.app) - Remote tech job board with great company profiles.
+- [Remotely Scaled](https://remotelyscaled.com/) - Free remote jobs read daily from companies' own careers sites; direct employers only, no staffing agencies.
 
 ---
 
